@@ -1,0 +1,240 @@
+/* RESET */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    overflow-x: hidden;
+}
+
+/* IMAGE DE FOND */
+.background {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+    background: url("bunch-grapes-wooden-barrel.jpg") no-repeat center center/cover;
+    z-index: -1;
+    filter: brightness(0.5);
+}
+
+/* MENU */
+.menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 150px;
+    height: 0;
+    padding-top: 20px;
+}
+
+.menu h2 {
+    color: white;
+    text-align: center;
+}
+
+.menu ul {
+    list-style: none;
+    padding: 0;
+}
+
+.menu a {
+    display: block;
+    color: white;
+    padding: 15px;
+    margin: 10px;
+    text-decoration: none;
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    transition: 0.1s;
+}
+
+.menu a:hover {
+    background: #f39c12;
+    transform: translateX(10px);
+}
+a{
+    color: white;
+}
+p{
+   color: white; 
+}
+/* CONTENU */
+.content {
+    margin-left: 240px;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+/* SLIDER */
+.slider {
+    width: 80%;
+    margin: auto;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.slides {
+    display: flex;
+    width: 300%;
+    animation: slide 20s infinite;
+}
+
+.slides img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+.image img{
+    
+    height: 200px;
+    width: 400px;
+    top: 0;
+    left: 0;
+    border-radius: 15px;
+   
+}
+* CARDS */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 30px 0;
+}
+
+.card {
+    background: #00a8ff;
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* SECTIONS */
+.section {
+    display: flex;
+    align-items: center;
+    margin: 40px 0;
+    gap: 20px;
+}
+
+.section img {
+    width: 50%;
+    border-radius: 10px;
+}
+
+.section.reverse {
+    flex-direction: row-reverse;
+}
+
+/* ACTIVITES */
+.activities {
+    margin-top: 30px;
+}
+
+.activities li {
+    background: #f1f2f6;
+    margin: 5px 0;
+    padding: 12px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.activities li:hover {
+    background: #dcdde1;
+}
+
+/* FOOTER */
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+}
+
+/* DARK MODE */
+body.dark {
+    background: #121212;
+    color: white;
+}
+
+body.dark .card {
+    background: #2f3640;
+}
+
+body.dark .activities li {
+    background: #2f3640;
+}
+
+/* ANIMATION */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .sidebar {
+        left: -250px;
+    }
+
+    .sidebar.active {
+        left: 0;
+    }
+
+    .content {
+        margin-left: 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        flex-direction: column;
+    }
+
+    .section img {
+        width: 90%;
+    }
+}
+
+/* ANIMATION SLIDER */
+@keyframes slide {
+    0% { transform: translateX(0); }
+    33% { transform: translateX(-100%); }
+    66% { transform: translateX(-200%); }
+    100% { transform: translateX(0); }
+}
+
+/* TEXTE */
+.description {
+    margin-top: 20px;
+    font-size: 18px;
+}
+
+/* ANIMATION APPARITION */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 2s forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

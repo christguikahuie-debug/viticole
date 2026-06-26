@@ -1,0 +1,85 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: url('images/vignes.jpg') no-repeat center center fixed;
+    background-size: cover;
+    color: #ffffff;
+    margin: 0;
+    padding: 40px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.apropos-container {
+    background: rgba(20,20,20,0.85);
+    padding: 40px;
+    border-radius: 15px;
+    width: 900px;
+    animation: fadeIn 1s ease-in-out;
+}
+
+h2 {
+    margin-bottom: 20px;
+    color: #facc15;
+    font-size: 36px;
+    text-align: center;
+}
+
+h3 {
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+.section {
+    margin-bottom: 40px;
+}
+
+/* CONTACTS */
+.contacts {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.contacts a {
+    font-size: 50px;
+    color: white;
+    transition: 0.3s;
+    text-decoration: none;
+}
+
+/* Couleurs des icônes */
+.contacts a:nth-child(1) {
+    color: #25D366; /* WhatsApp */
+}
+
+.contacts a:nth-child(2) {
+    color: #EA4335; /* Gmail */
+}
+
+.contacts a:nth-child(3) {
+    color: #1877F2; /* Facebook */
+}
+
+.contacts a:hover {
+    transform: scale(1.2);
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

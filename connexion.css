@@ -1,0 +1,134 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body avec image */
+body {
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: url("703756189043131.jpg") no-repeat center center/cover;
+}
+
+/* Overlay sombre */
+body::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    top: 0;
+    left: 0;
+}
+
+/* Conteneur */
+.container {
+    position: relative;
+    z-index: 1;
+    width: 350px;
+    padding: 35px 30px;
+    border-radius: 20px;
+
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+
+    box-shadow: 0 8px 30px rgba(0,0,0,0.4);
+    color: #fff;
+
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Titre */
+.container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Labels */
+label {
+    font-size: 14px;
+    display: block;
+    margin-bottom: 5px;
+}
+
+/* Inputs */
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+
+    background: rgba(255, 255, 255, 0.2);
+    color: #fff;
+}
+
+/* Placeholder */
+input::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Focus effet */
+input:focus {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+/* Bouton */
+input[type="submit"] {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+    background: linear-gradient(135deg, #00c3ff, #00ffae);
+    color: #000;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+/* Hover bouton */
+input[type="submit"]:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(0, 255, 174, 0.6);
+}
+
+/* Lien */
+.link {
+    margin-top: 15px;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* Lien style */
+.link a {
+    color: #00ffae;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.link a:hover {
+    text-decoration: underline;
+}

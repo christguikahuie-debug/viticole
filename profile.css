@@ -1,0 +1,95 @@
+/* =========================
+   PAGE PROFIL
+========================= */
+.content {
+    max-width: 600px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.avatar img,
+.profile-img {
+    width: 80px;          /* largeur fixe */
+    height: 80px;         /* hauteur fixe */
+    border-radius: 50%;   /* rend l’image circulaire */
+    border: 3px solid white;
+    object-fit: cover;    /* ajuste l’image sans déformation */
+    display: block;
+    margin: 0 auto;       /* centre l’image */
+}
+
+
+.content h1 {
+    text-align: center;
+    color: #1e3a8a;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* Formulaire */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form label {
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+form input {
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+form input:focus {
+    border-color: #2563eb;
+    outline: none;
+    box-shadow: 0 0 8px rgba(37,99,235,0.3);
+}
+
+/* Bouton */
+form button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: linear-gradient(45deg,#2563eb,#60a5fa);
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(37,99,235,0.4);
+}
+
+/* Mode sombre */
+body.dark .content {
+    background: #1f2937;
+    color: white;
+}
+
+body.dark form input {
+    background: #111827;
+    color: white;
+    border: 1px solid #444;
+}
+
+body.dark form input:focus {
+    border-color: #60a5fa;
+    box-shadow: 0 0 8px rgba(96,165,250,0.5);
+}
+
+body.dark form button {
+    background: linear-gradient(45deg,#3b82f6,#93c5fd);
+}
